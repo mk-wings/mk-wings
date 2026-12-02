@@ -27,22 +27,22 @@ I build **websites and tools** with **Python, JavaScript, HTML/CSS and MySQL**, 
 **About:** Intermediate HTML and CSS for building organized, responsive websites: forms and validation, tables, SVG, positioning, CSS functions, CSS Grid, and frameworks.
 
 - Presentation: [PDF](https://canva.link/0fdeqfd0047wsef)
-- Practical work: [Admin Dashboard](https://github.com/mk-wings/theodinproject/tree/main/intermediate-html-css/admin-dashboard) · [Auth Form](https://github.com/mk-wings/theodinproject/tree/main/intermediate-html-css/auth-form)
+- Practical work: [Admin Dashboard](https://github.com/mk-wings/theodinproject) · [Auth Form](https://github.com/mk-wings/theodinproject)
 
 ### JavaScript
 **About:** Organizing JavaScript code and building interactive projects with objects, constructors, factory functions, and the module pattern.
 
 - Presentation: [PDF](https://canva.link/c8ao9bqmvvq3yiy)
-- Practical work: [Library](https://github.com/mk-wings/theodinproject/tree/main/javascript/library) · [Tic-Tac-Toe](https://github.com/mk-wings/theodinproject/tree/main/javascript/tic-tac-toe)
+- Practical work: [Library](https://github.com/mk-wings/theodinproject) · [Tic-Tac-Toe](https://github.com/mk-wings/theodinproject)
 
 ## Past projects
 
 | Project | Description | Stack | Repository 
 |:--|:--|:--|:--|
-| Library | Book collection built with the module pattern and factory functions | JavaScript | [link](https://github.com/mk-wings/theodinproject/tree/main/javascript/library) 
-| Tic-Tac-Toe | Two-player game with win checks and turn switching | JavaScript | [link](https://github.com/mk-wings/theodinproject/tree/main/javascript/tic-tac-toe) 
-| Admin Dashboard | Dashboard layout with CSS Grid and forms | HTML & CSS | [link](https://github.com/mk-wings/theodinproject/tree/main/intermediate-html-css/admin-dashboard) 
-| Auth Form | Login form with validation | HTML & CSS | [link](https://github.com/mk-wings/theodinproject/tree/main/intermediate-html-css/auth-form)
+| Library | Book collection built with the module pattern and factory functions | JavaScript | [link](https://github.com/mk-wings/theodinproject) 
+| Tic-Tac-Toe | Two-player game with win checks and turn switching | JavaScript | [link](https://github.com/mk-wings/theodinproject) 
+| Admin Dashboard | Dashboard layout with CSS Grid and forms | HTML & CSS | [link](https://github.com/mk-wings/theodinproject) 
+| Auth Form | Login form with validation | HTML & CSS | [link](https://github.com/mk-wings/theodinproject)
 
 
 ## Homework
