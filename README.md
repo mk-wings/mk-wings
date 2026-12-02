@@ -43,17 +43,11 @@ I build **websites and tools** with **Python, JavaScript, HTML/CSS and MySQL**, 
 | Tic-Tac-Toe | Two-player game with win checks and turn switching | JavaScript | [link](https://github.com/mk-wings/theodinproject/tree/main/javascript/tic-tac-toe) 
 | Admin Dashboard | Dashboard layout with CSS Grid and forms | HTML & CSS | [link](https://github.com/mk-wings/theodinproject/tree/main/intermediate-html-css/admin-dashboard) 
 | Auth Form | Login form with validation | HTML & CSS | [link](https://github.com/mk-wings/theodinproject/tree/main/intermediate-html-css/auth-form)
-## Class activities
 
-| Date | Practical task | Link |
-|:--|:--|:--|
-| [DD.MM.YYYY] | [Task name] | [link] |
 
 ## Homework
 
-| Date | Assignment | Output |
-|:--|:--|:--|
-| [DD.MM.YYYY] | [Assignment name] | [link to code, PDF, or PPT] |
+ 2.12.26  || 11 FREE IBM courses ||  presentation [link to code, PDF, or PPT] 
 
 ## Achievements
 
