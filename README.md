@@ -47,7 +47,7 @@ I build **websites and tools** with **Python, JavaScript, HTML/CSS and MySQL**, 
 
 ## Homework
 
- 2.12.26  || 11 FREE IBM courses ||  presentation [link to code, PDF, or PPT] 
+ 2.12.26  || 11 FREE IBM courses ||  presentation [link](https://github.com/mk-wings/IBM-courses-presentations)
 
 ## Achievements
 
